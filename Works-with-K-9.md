@@ -2,7 +2,8 @@ Many other Android applications build on K-9's functionality.  Searching for K-9
 
 Security / Encryption:
 
-* [APG](https://market.android.com/details?id=org.thialfihar.android.apg) - GPG Email Encryption for Android
+* [APG](https://market.android.com/details?id=org.thialfihar.android.apg) - GPG Email Encryption for Android (not actively maintained)
+* [OpenKeychain](http://www.openkeychain.org/) - Successor of APG
 * [X509Tools](https://market.android.com/details?id=at.rundquadrat.android.x509tools)
 
 Widgets:
