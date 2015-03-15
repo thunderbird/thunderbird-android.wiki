@@ -16,17 +16,17 @@
 Change Logs are available for each of the code branches under active development.  These logs are automatically updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 :
 
-* [5.1xx Master (unstable) Development Branch.](http://k9mail.org/k-9/changelog_master_branch.xml)  (This includes change log history for earlier unstable versions as well: 4.9xx, 4.7xx, 4.5xx, 4.3xx.)
+* [5.1xx Master (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_master_branch.xml)  (This includes change log history for earlier unstable versions as well: 4.9xx, 4.7xx, 4.5xx, 4.3xx.)
 
-* [5.0xx (current stable) Branch.](http://k9mail.org/k-9/changelog_5.0-MAINT_branch.xml)
+* [5.0xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_5.0-MAINT_branch.xml)
 
 # Older Releases
 
 Release notes for earlier versions of K-9 Mail can be found below.
 
-* [4.8xx Branch.](http://k9mail.org/k-9/changelog_4.8-MAINT_branch.xml)  [_Note:_ The first two releases on this branch (4.800 & 4.801) will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Later releases (4.802+) are compatible with Android 2.2+ (Froyo).]
+* [4.8xx Branch.](https://k9mail.github.io/k-9/changelog_4.8-MAINT_branch.xml)  [_Note:_ The first two releases on this branch (4.800 & 4.801) will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Later releases (4.802+) are compatible with Android 2.2+ (Froyo).]
 
-* [4.590 Branch](http://k9mail.org/k-9/changelog_4.6-MAINT_branch.xml) (This was intended to become the 4.6xx branch, but issues related to the release of Android 4.4 interrupted K-9 Mail's normal release process.)
+* [4.590 Branch](https://k9mail.github.io/k-9/changelog_4.6-MAINT_branch.xml) (This was intended to become the 4.6xx branch, but issues related to the release of Android 4.4 interrupted K-9 Mail's normal release process.)
 
 # K-9 Mail 4.409
 
