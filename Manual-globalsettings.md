@@ -105,7 +105,9 @@ Disabling this will display read and unread messages using the same background c
 #### Threaded view
 Threaded view is enabled by default and groups messages that belong to the same thread. Currently only messages in the same folder are grouped. Specifically, this will not include messages sent by you if those messages are not also stored in the current folder.
 
-Please note that this is not the same as the conversation view you might know from e.g. Gmail.
+Please note that this is not the same as the conversation view you might know from e.g. Gmail. 
+
+To add own messages in threaded view: change *Sent folder* to *INBOX* in *Folder* settings under *Account settings*. Note: own messages are no longer stored (and synced) in *Sent* folder.
 
 #### Show split-screen
 This setting allows you to display the message list next to the message view. This is mainly useful for devices with a rather large screen, i.e. tablets.
