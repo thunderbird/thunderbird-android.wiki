@@ -26,10 +26,7 @@
         Port: 465
         Security type: SSL (always)
 
->If you have any trouble, you may have to turn on 'Less Secure Apps' support for your Gmail account.
-Explanation: [https://support.google.com/accounts/answer/6010255?hl=](https://support.google.com/accounts/answer/6010255?hl=en)
-Setting: [https://www.google.com/settings/security/lesssecureapps](https://www.google.com/settings/security/lesssecureapps)
-
+>If you have any trouble, you may have to turn on ['Less Secure Apps'](https://support.google.com/accounts/answer/6010255?hl=en) support for your Gmail account. Toggle it [here](https://www.google.com/settings/security/lesssecureapps).
 
 >Now that your account is set up, learn how actions in your client sync with Gmail.
 You can read your Gmail messages from a client or device that supports POP, like Microsoft Outlook.
