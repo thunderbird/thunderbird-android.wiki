@@ -111,7 +111,6 @@ K-9 normally doesn't take much bandwidth. It is comparable to other Android mail
 
 This normally happen when you have a POP account that has a huge inbox folder. If you have a inbox of about 2500 messages in it, it would generate data exchange between K-9 and the POP server in the order of 120k per refresh query.
 
-To prevent that to happen, you simply have to move all these messages in another folder in your account. We don't recommand to keep all your incoming messages into the inbox of your POP account.
 
 ### <a name="anchor11"></a> K-9 is crashing, please help!
 
