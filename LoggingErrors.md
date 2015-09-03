@@ -32,7 +32,7 @@ To fetch the debug log you can either attach the device to your PC and use the t
     0. Make sure that _"Level"_ is set to _"Verbose"_ (default setting). It's also usually useful to set _"Format"_ to _"Time"_ if logging something that happens over time instead of at some particular moment.
 
 ## Step 4: Create an Issue in our Bug Tracker
-To be able to fix your problem we need to know about it. Please create a [new issue](https://code.google.com/p/k9mail/issues/entry) in our [bug tracker](https://code.google.com/p/k9mail/issues/list). Attach a copy of the debug log you just created.
+To be able to fix your problem we need to know about it. Please create a [new issue](https://github.com/k9mail/k-9/issues/new) in our [bug tracker](https://github.com/k9mail/k-9/issues). Attach a copy of the debug log you just created.
 
 It's ok to remove your password from the debug log. Other than that, please give us as much of the log as you possibly can. 
 
