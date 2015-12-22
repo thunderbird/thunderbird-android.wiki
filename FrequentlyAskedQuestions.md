@@ -140,7 +140,7 @@ Stable releases are changed only minimally when necessary, and should work just 
 
 Development releases are the latest and (hopefully) greatest, but may introduce new bugs or break things that were working before. You might find that K-9 no longer works on your device with an older version of Android (somewhere in 4.1xx we quit supporting Android older than 2.1, which means that K-9 4.2xx will only support Android 2.1 and newer). This is where new features happen (as well as bug fixes and security updates), and by using development releases you can help us to spot and fix new bugs early.
 
-Every version of K-9 is available to be downloaded [[here|https://code.google.com/p/k9mail/downloads/list]]. They are sorted by date, most recent first, and you can see that some 4.0xx releases are listed above some 4.1xx releases. Often a 4.0xx release will happen at the same time as a 4.1xx release.
+Every version of K-9 is available to be downloaded [[here|https://github.com/k9mail/k-9/releases]]. They are sorted by date, most recent first, and you can see that some 4.0xx releases are listed above some 4.1xx releases. Often a 4.0xx release will happen at the same time as a 4.1xx release.
 
 ### <a name="anchor14"></a> What is the difference between pushing and polling?
 
