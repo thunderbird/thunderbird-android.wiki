@@ -144,7 +144,15 @@ Every version of K-9 is available to be downloaded [[here|https://github.com/k9m
 
 ### <a name="anchor14"></a> What is the difference between pushing and polling?
 
-Depending on what type of account you have configured, K-9 may support either push or poll for fetching new mail (see Account settings > Fetching mail). At this time, K-9 only supports push for IMAP accounts. Polling refers to the mail client periodically asking the mail server for new mail, on some configured time increment. Pushing refers to the mail client keeping an open connection to the mail server, so that the server can inform the client of new mail as soon as it is received. Pushing typically uses more battery for a few reasons. First, when you have any account configured to push, this keeps an Android service running at all times. This service keeps 1 open connection to the mail server for each folder configured to push (which also uses battery power). And lastly, pushing will typically lead to more frequent communications between the client and the server.
+Depending on what type of account you have configured, K-9 may support either push or poll for fetching new mail (see Account settings > Fetching mail). At this time, K-9 only supports push for IMAP accounts. 
+
+Polling refers to the mail client periodically asking the mail server for new mail, on some configured time increment. 
+
+Pushing refers to the mail client keeping an open connection to the mail server, so that the server can inform the client of new mail as soon as it is received. 
+
+Pushing typically uses more battery than periodic polling. First, when you have any account configured to push, this keeps an Android service running at all times. This service keeps 1 open connection to the mail server for each folder configured to push (which also uses battery power). And lastly, pushing will typically lead to more frequent communications between the client and the server.
+
+With polling however there is a delay between an email arriving and it being received (e.g. if it arrives just after the last poll it will be delayed for nearly an entire poll interval). At higher poll rates, the overhead of polling and not receiving any messages, plus the near constant connection being open makes it less battery efficient.
 
 ### <a name="anchor15"></a> Why is K-9 telling me, "Syncing disabled"?
 
