@@ -111,13 +111,16 @@ confirmed, and the one in the From address exists as a user id but is
 not confirmed.  This state can be solved by asking the user to confirm
 the newly encountered user id.
 
-*** Encrypted, but Problematic Signature
+*** Encrypted, but with Problematic Signature
 
 [[http://valodim.stratum0.net/k9docs/signcrypt_unknown.svg]]
 
 - Signed by Unavailable Key
 
-The e-mail
+The key used for signing is not available, and could not be fetched,
+so the signature data could not actually be verified.  This situation
+can often be remedied by fetching the signing public key from
+keyservers.
 
 - Signed by Mismatched key
 
@@ -141,13 +144,18 @@ most commonly if it uses an outdated algorithm or small bit size.
 This state is very similar to an expired or revoked key, and can be
 treated the same.
 
-*** Encrypted, but Error State
+*** Encrypted, but with Irrecoverable Error
 
 [[http://valodim.stratum0.net/k9docs/signcrypt_error.svg]]
 
 - Invalid Signature
 
+The signature did not check out, so this is an actual error state.
+
 - MDC Failure
+
+The Modification Detection packet of the encrypted data could not be
+verified, which means the data was tampered with.
 
 *** Encrypted, Not Signed
 
