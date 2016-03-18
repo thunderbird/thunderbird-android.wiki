@@ -165,4 +165,5 @@ Discouraged! (will deal with it later)
 
 [[http://valodim.stratum0.net/k9docs/disabled.svg]]
 
-Trivial
+Trivial. Since encryption was not enabled in the first place, this is
+a grey struck-through lock, staying out of the user's way.
