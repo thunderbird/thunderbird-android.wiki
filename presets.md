@@ -3,7 +3,7 @@
 ***
 **common settings**  
     * [Hotmail/Outlook/Live/MSN](msn)  
-    * [yahoo](yahoo)  
-    * [AOL/CompuServe/aim](aim)  
-    * [gmail](gmail)  
+    * [Yahoo](yahoo)  
+    * [AOL/CompuServe/AIM](aim)  
+    * [Google Mail / GMail](gmail)  
     * [web.de](webde)  
