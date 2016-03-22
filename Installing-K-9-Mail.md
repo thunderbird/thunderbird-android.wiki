@@ -1,8 +1,7 @@
 ## Google Play
 The easiest way to install K-9 Mail is to get it from Google Play.
 
-[![Get it on Google Play](http://developer.android.com/images/brand/en_generic_rgb_wo_45.png)
-](https://play.google.com/store/apps/details?id=com.fsck.k9)
+[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" width="185">](https://play.google.com/store/apps/details?id=com.fsck.k9)
 
 If you like to be one of the first to check out new features and don't mind the occasional bug, you might want to [become an alpha tester](AlphaTester).
 
