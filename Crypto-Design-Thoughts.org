@@ -2,9 +2,10 @@
 
 A received email can be in a lot of different states regarding crypto:
 It can be encrypted or not, and signed with different degrees of trust
-and correctness. There are three mostly independent factors involved:
-- Encrypted: yes/no
-- Signed: yes/no/invalid
+and correctness. There are three independent factors involved which
+are mostly independent:
+- Encrypted: yes/no/error
+- Signed: yes/no/error
 - Signing-Key: unknown/mismatch/unverified/verified/expired/revoked/insecure
 
 ** Basic Design Choices
