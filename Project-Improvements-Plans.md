@@ -45,7 +45,7 @@ We could have a list like the following
 
 Tapping an individual account would go to the folder list.
 
-## Folder List
+### Folder List
 
 The folder list itself needs re-working to support sub-folders. Using the navigation drawer we could provide quick-links back up so not have to worry too much about depth. We can limit to displaying the parent folder, folders at this level and the one below.
 
