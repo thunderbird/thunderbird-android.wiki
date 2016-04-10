@@ -85,7 +85,11 @@ Compose could optionally be moved to a Floating Action Button
 
 We've talked in various comment sections about improving error handling and showing unreads.
 
-We should introduce a sort of 'social media-style' notifications screen (with less prominence than they usually get). This would show new emails and errors (in as a friendly fashion as possible). Default actions for incoming email would be similar to the notification pop-up. For errors it would be possible to re-try it. Actions where will failed to provide a friendly error and which were 'interesting' would provide a 'Report error' option to download a debug log.
+We should introduce a sort of 'social media-style' notifications screen (with less prominence than they usually get). This would show new emails and errors (in as a friendly fashion as possible). Default actions for incoming email would be similar to the notification pop-up. 
+
+For errors it would be possible to re-try it. Actions where will failed to provide a friendly error and which were 'interesting' would provide a 'Report error' option to download a debug log.
+
+For synchronization errors it would be possible to see which synchronization action was failing and why, allowing users to cancel individual synchronization failures.
 
 It would be linked from the current notifications entry.
 
