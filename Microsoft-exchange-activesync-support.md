@@ -49,3 +49,14 @@ support sending through exchange, receiving email through exchange, add security
 ## August 2 - August 21:
 * Additional security measures (storage encryption, password protection and device wipe-out)
 * More documentation and tests
+
+
+(Addendum  - Connection details for MSN):
+
+> With EAS you can get your email immediately, as well as see all your folders, calendar and contacts in one place. If your email app supports Exchange ActiveSync and you need to configure it manually, use the following settings.
+
+        Server address: s.outlook.com
+        Domain: <leave empty>
+        User name: Your email address
+        Password: Your password
+        TLS/SSL encryption required: Yes
