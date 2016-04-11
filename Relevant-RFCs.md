@@ -39,7 +39,7 @@ We support SMTP for sending e-mail
 
 ### POP3
 
-* RFC 918 – POST OFFICE
+* RFC 918 – POST OFFICE PROTOCOL
 * RFC 937 – POST OFFICE PROTOCOL – VERSION 2
 * RFC 1081 – Post Office Protocol – Version 3
 * RFC 1939 – Post Office Protocol – Version 3 (STD 53)
