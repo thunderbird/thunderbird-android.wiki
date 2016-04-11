@@ -60,8 +60,10 @@ We support POP3 for receiving e-mail
 
 We support WebDAV for receiving e-mail
 
-### PGP
+### PGP/MIME
 
+* RFC 1847 - Security Multiparts for MIME: Multipart/Signed and Multipart/Encrypted
+* RFC 3156 - MIME Security with OpenPGP
 * RFC 4880 - OpenPGP Message Format
 
 We support OpenPGP for reading and writing encrypted e-mail
