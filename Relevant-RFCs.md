@@ -114,10 +114,10 @@ We want to receive and send S/MIME formatted e-mail in the future
 
 ### SIEVE
 
-RFC 3028 - Sieve: A Mail Filtering Language
-RFC 5228 - Sieve: A Mail Filtering Language (obsoletes 3028)
-RFC 5230 - Sieve Email Filtering: Vacation Extension
-RFC 5804 - A Protocol for Remotely Managing Sieve Scripts
+* RFC 3028 - Sieve: A Mail Filtering Language
+* RFC 5228 - Sieve: A Mail Filtering Language (obsoletes 3028)
+* RFC 5230 - Sieve Email Filtering: Vacation Extension
+* RFC 5804 - A Protocol for Remotely Managing Sieve Scripts
 
 See for more: https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)
 
