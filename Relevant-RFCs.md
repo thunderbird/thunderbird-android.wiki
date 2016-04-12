@@ -7,13 +7,22 @@ Collating a list of RFC documents and how they are relevant to K-9.
 
 We obviously must support e-mail address formats
 
+### Internationalisation
+
+RFC 1468 - Japanese Character Encoding for Internet Messages
+
+We aim to support a global audience
+
 ### MIME
 
+* RFC 822 - STANDARD FOR THE FORMAT OF ARPA INTERNET TEXT MESSAGES
 * RFC 2045 - Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies
 * RFC 2046 - Multipurpose Internet Mail Extensions (MIME) Part Two: Media Types (obsoletes 1521, 1522, 1590)
 * RFC 2047 - MIME (Multipurpose Internet Mail Extensions) Part Three: Message Header Extensions for Non-ASCII Text (obsoletes 1521, 1522, 1590)
 * RFC 2048 - Multipurpose Internet Mail Extensions (MIME) Part Four: Registration Procedures
 * RFC 2049 - Multipurpose Internet Mail Extensions (MIME) Part Five: Conformance Criteria and Examples
+* RFC 2183 - Communicating Presentation Information in Internet Messages: The Content-Disposition Header Field
+* RFC 2184 - MIME Parameter Value and Encoded Word Extensions: Character Sets, Languages, and Continuations
 * RFC 2369 - The Use of URLs as Meta-Syntax for Core Mail List Commands and their Transport through Message Header Fields
 * RFC 4021 - Registration of Mail and MIME Header Fields
 * RFC 4288 - Media Type Specifications and Registration Procedures
@@ -24,7 +33,7 @@ We receive and send MIME formatted e-mail
 ### IMAP
 
 * RFC 2177 - IMAP4 IDLE command
-* RFC 3051 - INTERNET MESSAGE ACCESS PROTOCOL - VERSION 4rev1
+* RFC 3501 - INTERNET MESSAGE ACCESS PROTOCOL - VERSION 4rev1
 * RFC 4551 - IMAP Extension for Conditional STORE Operation or Quick Flag Changes Resynchronization
 
 See also: http://www.imapwiki.org/ImapRFCList for lots more
@@ -34,6 +43,7 @@ We support IMAP for receiving e-mail
 ### SMTP
 
 * RFC 281 - Simple Mail Transfer Protocol
+* RFC 1047 - DUPLICATE MESSAGES AND SMTP
 
 We support SMTP for sending e-mail
 
@@ -45,6 +55,7 @@ We support SMTP for sending e-mail
 * RFC 1939 – Post Office Protocol – Version 3 (STD 53)
 * RFC 1957 – Some Observations on Implementations of the Post Office Protocol (POP3)
 * RFC 2195 – IMAP/POP AUTHorize Extension for Simple Challenge/Response
+* RFC 2231 - MIME Parameter Value and Encoded Word Extensions: Character Sets, Languages, and Continuations
 * RFC 2384 – POP URL Scheme
 * RFC 2449 – POP3 Extension Mechanism
 * RFC 2595 – Using TLS with IMAP, POP3 and ACAP
@@ -77,6 +88,7 @@ While we don't parse HTML ourselves currently, we do want to support detecting H
 ### URLs
 
 * RFC 2368 - The mailto URL scheme
+* RFC 3987 - Internationalized Resource Identifiers (IRIs)
 
 E-mails often contain URLs which we want to be able to parse and interpret usefully
 
