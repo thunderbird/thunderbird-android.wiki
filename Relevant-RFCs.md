@@ -111,3 +111,14 @@ We have requests for these encryption protocols
 * RFC 5751 - Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 3.2 Message Specification
 
 We want to receive and send S/MIME formatted e-mail in the future
+
+### SIEVE
+
+RFC 3028 - Sieve: A Mail Filtering Language
+RFC 5228 - Sieve: A Mail Filtering Language (obsoletes 3028)
+RFC 5230 - Sieve Email Filtering: Vacation Extension
+RFC 5804 - A Protocol for Remotely Managing Sieve Scripts
+
+See for more: https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)
+
+There has been requests to support SIEVE for server side filtering. However support for SIEVE is not present on any of the major providers - Google has not adopted SIEVE for it's own filters for example.
