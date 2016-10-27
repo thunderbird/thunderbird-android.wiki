@@ -9,6 +9,7 @@
 * OAuth2 for supported providers
 * Integrate crypto provider configuration into setup flow
 * Settings import
+* User friendly display of errors ([like that seen when misconfiguring TLS vs STARTSSL](https://github.com/k9mail/k-9/issues/1757))  and bad certificates with appropriate warning behaviour
 * …
 
 
