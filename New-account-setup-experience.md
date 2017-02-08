@@ -12,5 +12,3 @@
 * User friendly display of errors ([like that seen when misconfiguring TLS vs STARTSSL](https://github.com/k9mail/k-9/issues/1757))  and bad certificates with appropriate warning behaviour
 * …
 
-
-See also: [An user friendly account set-up wizard with automatic settings detection](https://github.com/k9mail/k-9/wiki/An-user-friendly-account-set-up-wizard-with-automatic-settings-detection-mechanisms.)
