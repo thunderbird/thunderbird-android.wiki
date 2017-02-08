@@ -1,1 +1,0 @@
-A Fully-Qualified Domain Name -- or FQDN -- is the complete DNS name of a specific host.  In short, it's a name with more than one dot in it, like mail.aol.com.
