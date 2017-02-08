@@ -7,14 +7,14 @@ K-9 Mail targets Java 1.7. The current development version of K-9 Mail runs on A
 ## Requirements
 
 Install the following via the [Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html):
-* Android SDK Build-tools 23.0.1
-* SDK Platform 23
+* Android SDK Build-tools 24.0.3
+* SDK Platform 24
 * Android Support Repository
 * Android Support Library
 
 
 ## Building with Android Studio
-If you want to modify K-9 Mail we highly recommend using [Android Studio](http://developer.android.com/sdk/index.html). You need at least version 1.5.
+If you want to modify K-9 Mail we highly recommend using [Android Studio](http://developer.android.com/sdk/index.html).
 
 Use the "Import project" functionality of Android Studio to start the import wizard. Then select K-9 Mail's `settings.gradle` file from the project root. The rest should happen automatically.
 
