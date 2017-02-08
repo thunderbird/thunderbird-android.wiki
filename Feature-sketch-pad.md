@@ -43,18 +43,6 @@ This is a page intended for developers to sketch and discuss ideas for new featu
 
 See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
 
-# Full MIME message storage
-
-Needs a new database structure. Is a requirement for S/MIME and PGP/MIME.
-
-# PGP/MIME Support
-
-Hand proper MIME message to APG.
-
-# S/MIME Support
-
-Once PGP/MIME is working. APG will probably include support for S/MIME, too.
-
 # Tablet UI
 
 * With 2+ panes: drag and drop to move a message to another folder would be nice
@@ -72,13 +60,6 @@ Filter should be able trigger the following actions:
 # Exchange ActiveSync implementation
 
 Integrate AOSP code.
-
-# On-device security 
-
-* Application locked by master password
-* Password-locked accounts
-* Encrypted databases
-* Use the [Android Accounts API](https://github.com/k9mail/k-9/wiki/AndroidAccountsAPI) to store passwords
 
 # Saved searches / "Virtual folders"
 
