@@ -14,7 +14,7 @@ K-9 Mail can be installed from [Google Play](https://play.google.com/store/apps/
 # Formal Prerequisites
 * Be a student enrolled at a university
 * Solid understanding of Java
-* Basic knowledge of Android programming is recommended
+* Knowledge of Android programming is recommended
 
 # Contribution Guidelines
 1. Read the [README](https://github.com/k9mail/k-9/blob/master/README.md), especially the notes about coding styles
@@ -50,9 +50,9 @@ Remember: we want you to succeed and we'd like you to stick around.
 This is a list of larger tasks which we have on our roadmap, and which we feel are well suited for GSoC projects. This is not an exhaustive list, if you have a great feature in mind feel free to suggest your own! We are always up for discussion.
 
 ## Improved Account Setup
-**Brief explanation:** Longer description of task
+**Brief explanation:** The account setup experience is one of the oldest and most outdated parts of K-9 Mail: It reflects the state of the art from the late 2000s, where users were asked for their IMAP server address and port. Standardization improved since then, and modern e-mail clients should ask the user no more than their e-mail address and password, figuring out technical details from mechanisms such as [rfc6186](https://tools.ietf.org/html/rfc6186) or Thunderbird's [Autoconfiguration](https://developer.mozilla.org/en-US/docs/Mozilla/Thunderbird/Autoconfiguration). This tasks involves replacing the current account setup entirely, integrating auto-detection of technical details with a simple UI that asks for technical details only as a fallback.
 
-**Expected results:** New account setup workflow, with better UI and better auto-detect of settings
+**Expected results:** New account setup workflow, with better UI and better automatic detection of settings
 
 **Priority:** high
 
