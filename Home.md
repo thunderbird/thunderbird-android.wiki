@@ -21,10 +21,7 @@ Found a bug?
 * [[BuildingK9]] describes how to build the project
 * [Manual](http://k9mail.github.io/) contains the beginnings of a user manual. If you know things, please [contribute to it](https://github.com/k9mail/k9mail.github.io/issues)
 * [[GitGuide]] describes how to set up and use Git and GitHub for K-9 (has some useful information even if you're familiar with GitHub)
-* [[DocGitGuide]] describes how to work with GitHub wiki and help document K-9.  
 
 If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how to help us help you.
-
-A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]].
 
 Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=%23k-9).
