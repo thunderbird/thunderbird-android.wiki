@@ -26,7 +26,7 @@ K-9 Mail can be installed from [Google Play](https://play.google.com/store/apps/
 We require one accepted patch (pull request) from each potential GSoC student, before accepting the student for GSoC participation.  
 The reason for this requirement is that you can show us that you have succeeded in building K-9 Mail, and that you have understood a little piece of K-9's code and are able to improve it. 
 
-To make it easier for you to get started, we picked some (hopefully) easy issues for this purpose: https://github.com/k9mail/k-9/labels/help-wanted
+To make it easier for you to get started, we picked some (hopefully) easy issues for this purpose: https://github.com/k9mail/k-9/labels/beginner
 
 Keep in mind that mentoring is about providing guidance to help you solve your task, but we don't want to keep holding your hand all the way. It's important for us to know that you can code and solve technical challenges on your own, while also maintaining a constructive dialogue of relevant design decisions with us.
 
