@@ -63,3 +63,18 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 **Mentor:** Vincent Breitmoser
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+
+## JMap
+**Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMap](jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
+
+**Expected results:** Basic support for JMap
+
+**Priority:** medium
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** high
+
+**Mentor:** Vincent Breitmoser
+
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
