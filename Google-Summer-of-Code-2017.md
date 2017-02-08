@@ -19,7 +19,7 @@ K-9 Mail can be installed from [Google Play](https://play.google.com/store/apps/
 # Contribution Guidelines
 1. Read the [README](https://github.com/k9mail/k-9/blob/master/README.md), especially the notes about coding styles
 2. Fork K-9 Mail and contribute code (the best part ;) )
-3. If you have questions, or in #k-9 on irc.freenode.net! (Can also be accessed via [Riot](riot.im/app/#/room/#freenode_#k-9))
+3. If you have questions, or in [#k-9](http://webchat.freenode.net/?channels=%23k-9) on irc.freenode.net! (Can also be accessed via [Riot](riot.im/app/#/room/#freenode_#k-9))
 4. Open a pull request on Github. We will help with occurring problems and merge your changes back into the main project.
 
 # "One patch" rule
