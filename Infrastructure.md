@@ -8,16 +8,6 @@ This page tries to list the current 'infrastructure' available to the project al
 * Members:
   * See https://github.com/k9mail?tab=members
 
-## Google Code Project
-* Link: https://code.google.com/p/k9mail/
-* Owners:
-  * Jesse
-  * Ashley
-  * Andrew (achen)
-  * cketti
-* Committers (moderators for the bug tracker):
-  * See https://code.google.com/p/k9mail/people/list
-
 ## Google Groups
 
 ### K-9 Mail
@@ -79,9 +69,6 @@ This page tries to list the current 'infrastructure' available to the project al
   * Jesse
   * cketti
   * ...
-
-### Bot (k9notify)
-* Owner: Ashley
 
 ## Transifex
 * Link: https://www.transifex.com/projects/p/k9mail/
