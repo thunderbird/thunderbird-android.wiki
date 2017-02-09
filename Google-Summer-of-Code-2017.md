@@ -95,3 +95,18 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 **Mentor:** Vincent Breitmoser
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+
+## Proxy Support
+**Brief explanation:** Support for proxies at the application level is a nice feature to have for users with that extra bit of privacy requirement, since it allows obfuscating communication with their e-mail server. It also enables use of TOR using the [Orbot](https://guardianproject.info/apps/orbot/) App. This feature has a high reliability requirement - if the user configures a proxy, we must make sure never to establish a direct connection.
+
+**Expected results:** Support for proxying, and TOR support using Orbot
+
+**Priority:** medium
+
+**Knowledge Prerequisite:** Java programming
+
+**Skill level:** medium
+
+**Mentor:** Vincent Breitmoser
+
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
