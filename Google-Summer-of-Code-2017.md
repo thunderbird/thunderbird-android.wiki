@@ -3,13 +3,15 @@
 This is a page showing all proposed ideas for our application for the [Google Summer of Code 2017](https://summerofcode.withgoogle.com/).
 
 # About K-9 Mail
-[K-9 Mail](k9mail.github.io) is an open source email client with support for multiple accounts, search, IMAP push email, multi-folder sync, flagging, filing, signatures, BCC-self, PGP/MIME & more!
+[K-9 Mail](k9mail.github.io) is an open source email client with support for multiple accounts, search, IMAP push email, multi-folder sync, flagging, filing, signatures, BCC-self, OpenPGP & more! K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
 
 <img src="https://lh6.ggpht.com/JeLz0aBpONmCVz4KZeRbo443LfgokOQAJca0qmXbgvGn-EjwqVWTx1a1BJyKxGCw59Xw=h900-rw" alt="Screenshot" height="512" width="306" align="right" />
 
-K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
+K-9 is very old - almost as old as can be, by Android standards. We regained a lot of development momentum in 2016, and want to make 2017 the year where we get up to speed with what's expected of a modern and competitive App. This means material design, but also an optimized user experience and compatibility with more recent Android features.
 
-K-9 Mail can be installed from [Google Play](https://play.google.com/store/apps/details?id=com.fsck.k9) and [F-Droid](https://f-droid.org/app/com.fsck.k9).
+We are serious about freedom as in free speech, but also about software engineering: We have an open development process, but nothing gets merged without proper code review.
+
+To speed up our development pace even more in 2017, we are looking for contributors who want to join us, gather some Android experience,  bolster their street cred (and of course receive that sweet paycheck).
 
 # Formal Prerequisites
 * Be a student enrolled at a university
