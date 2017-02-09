@@ -82,7 +82,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ## Rich-Text Mail Composition
-**Brief explanation:** Editing of rich-text content and composition of HTML mails is a feature that has is  requested every once in a while. It is one of the main selling points of Kaiten, a proprietary fork of K-9. This fork has not been maintained in a while, but its code is available as a starting point to bring this feature back into K-9 itself. While rich-text editing is a nice feature to have, it is important to recognize that a large part of our user base prefers sticking to good old plain text email, meaning this feature must be implemented in a way that gets out of the way of those users.
+**Brief explanation:** Editing of rich-text content and composition of HTML mails using a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) editor is a feature that is requested every once in a while. It is one of the main selling points of Kaiten, a proprietary fork of K-9. This fork has not been maintained in a while, but its code is available as a starting point to bring this feature back into K-9 itself. While rich-text editing is a nice feature to have, it is important to recognize that a large part of our user base prefers sticking to good old plain text email, meaning this feature must be implemented in a way that gets out of the way of those users.
 
 **Expected results:** Seamless rich-text editing in mail composition, preserving support for plaintext
 
@@ -107,6 +107,6 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Skill level:** medium
 
-**Mentor:** Vincent Breitmoser
+**Mentor:** Dominik Schürmann
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
