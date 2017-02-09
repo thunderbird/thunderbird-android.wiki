@@ -51,7 +51,7 @@ Remember: we want you to succeed and we'd like you to stick around.
 
 This is a list of larger tasks which we have on our roadmap, and which we feel are well suited for GSoC projects. This is not an exhaustive list, if you have a great feature in mind feel free to suggest your own! We are always up for discussion.
 
-## Improved Account Setup
+### Improved Account Setup
 **Brief explanation:** The account setup experience is one of the oldest and most outdated parts of K-9 Mail: It reflects the state of the art from the late 2000s, where users were asked for their IMAP server address and port. Standardization improved since then, and modern e-mail clients should ask the user no more than their e-mail address and password, figuring out technical details from mechanisms such as [rfc6186](https://tools.ietf.org/html/rfc6186) or Thunderbird's [Autoconfiguration](https://developer.mozilla.org/en-US/docs/Mozilla/Thunderbird/Autoconfiguration). This tasks involves replacing the current account setup entirely, integrating auto-detection of technical details with a simple UI that asks for technical details only as a fallback.
 
 **Expected results:** New account setup workflow, with better UI and better automatic detection of settings
@@ -66,7 +66,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
-## JMap
+### JMap
 **Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMap](jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
 
 **Expected results:** Basic support for JMap
@@ -81,7 +81,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
-## Rich-Text Mail Composition
+### Rich-Text Mail Composition
 **Brief explanation:** Editing of rich-text content and composition of HTML mails using a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) editor is a feature that is requested every once in a while. It is one of the main selling points of Kaiten, a proprietary fork of K-9. This fork has not been maintained in a while, but its code is available as a starting point to bring this feature back into K-9 itself. While rich-text editing is a nice feature to have, it is important to recognize that a large part of our user base prefers sticking to good old plain text email, meaning this feature must be implemented in a way that gets out of the way of those users.
 
 **Expected results:** Seamless rich-text editing in mail composition, preserving support for plaintext
@@ -96,7 +96,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
-## Proxy Support
+### Proxy Support
 **Brief explanation:** Support for proxies at the application level is a nice feature to have for users with that extra bit of privacy requirement, since it allows obfuscating communication with their e-mail server. It also enables use of TOR using the [Orbot](https://guardianproject.info/apps/orbot/) App. This feature has a high reliability requirement - if the user configures a proxy, we must make sure never to establish a direct connection.
 
 **Expected results:** Support for proxying, and TOR support using Orbot
@@ -110,3 +110,19 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 **Mentor:** Dominik Schürmann
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+
+## Smaller Ideas
+
+These ideas are of a smaller scale, and can likely be done in a week. We recommend students pick one of these in addition to one of the larger tasks above, to either do at the beginning to get more comfortable with the code base, or take a break off their main task in the middle for some diversity (working on a single task for twelve weeks can be exhausting!)
+
+### Image Attachment Resizing
+Smartphone cameras typically take pictures at several megapixels resolution, resulting in filesizes of a megabyte or more. These files are very large for attachments, so it would be helpful to ask the user if they want to downscale them, showing a dialog that offers between Original, Medium or Small size. Code for this functionality can probably be reused from either [Sendreduced](https://github.com/arpruss/sendreduced/) or [Riot](https://github.com/vector-im/riot-android) which has this functionality already.
+
+### Show Mail Source (or structure)
+K-9 previously didn't store the original source of emails, which is why it doesn't have a "view source" feature. Since a recent database upgrade we do store this data, so this should now be a simple feature to implement. Bonus points for making quoted-printable or base64-encoded attachments collapsible.
+
+### Save E-Mail/Mailbox to File
+Similar to showing email source, this is now a feature that can be added relatively easily. As an extension of this, entire folders could be saved into mailbox files and also imported from there, yielding a simple yet effective backup mechanism. This latter feature is probably a task for multiple weeks on its own.
+
+### Progress Indicator while fetching Attachment
+We do keep users waiting while fetching attachments in mail view. Showing a meaningful progressbar (rather than the indeterminate one) would be helpful to reassure users that something is happening, or find out when there is no progress.
