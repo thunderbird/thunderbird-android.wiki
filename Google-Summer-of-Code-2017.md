@@ -66,6 +66,21 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
+### IMAP CONDSTORE/QRESYNC Suport
+**Brief explanation:** Specified in [RFC7162](https://www.ietf.org/rfc/rfc7162.txt), the CONDSTORE and QRESYNC extensions to the IMAP protocol provide an enhanced way of synchronizing the local mail store with the remote state. This reduces the number of roundtrips required between client and server for a polling operation, saving significant amounts of time, traffic, and battery life.
+
+**Expected results:** Support for CONDSTORE and/or QRESYNC in the IMAP synchronization routine
+
+**Priority:** high
+
+**Knowledge Prerequisite:** Java programming, basic knowledge about e-mail infrastructure
+
+**Skill level:** medium-high
+
+**Mentor:** Vincent Breitmoser
+
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+
 ### JMAP
 **Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMAP](jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
 
