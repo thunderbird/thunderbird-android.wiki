@@ -1,6 +1,6 @@
 Regular meetings are currently scheduled for Monday 6pm UTC, every two weeks (starting 2017-02-20)
 
-# Notes
+## Notes
 
 - Meeting on 2017-02-20, IRC, attending: cketti, philipwhiuk, Valodim
  
