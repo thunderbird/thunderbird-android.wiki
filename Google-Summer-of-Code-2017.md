@@ -21,7 +21,7 @@ To speed up our development pace even more in 2017, we are looking for contribut
 # Contribution Guidelines
 1. Read the [README](https://github.com/k9mail/k-9/blob/master/README.md), especially the notes about coding styles
 2. Fork K-9 Mail and contribute code (the best part ;) )
-3. If you have questions, or in [#k-9](http://webchat.freenode.net/?channels=%23k-9) on irc.freenode.net! (Can also be accessed via [Riot](riot.im/app/#/room/#freenode_#k-9)). The [development documentation](https://k9mail.github.io/documentation/development.html) contains some notes on the application structure.
+3. If you have questions, or in [#k-9](http://webchat.freenode.net/?channels=%23k-9) on irc.freenode.net! (Can also be accessed via [Riot](https://riot.im/app/#/room/#freenode_#k-9)). The [development documentation](https://k9mail.github.io/documentation/development.html) contains some notes on the application structure.
 4. Open a pull request on Github. We will help with occurring problems and merge your changes back into the main project.
 
 # "One patch" rule
