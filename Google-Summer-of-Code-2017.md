@@ -82,7 +82,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 **Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ### JMAP
-**Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMAP](jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
+**Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMAP](http://jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
 
 **Expected results:** Basic support for JMAP
 
