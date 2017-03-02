@@ -64,7 +64,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Mentor:** Vincent Breitmoser
 
-**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9:matrix.org) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ### IMAP CONDSTORE/QRESYNC Suport
 **Brief explanation:** Specified in [RFC7162](https://www.ietf.org/rfc/rfc7162.txt), the CONDSTORE and QRESYNC extensions to the IMAP protocol provide an enhanced way of synchronizing the local mail store with the remote state. This reduces the number of roundtrips required between client and server for a polling operation, saving significant amounts of time, traffic, and battery life.
@@ -79,7 +79,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Mentor:** Vincent Breitmoser
 
-**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9:matrix.org) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ### JMAP
 **Brief explanation:** Most modern e-mail clients use IMAP for communication with the user's e-mail provider. This is missing critical features for a modern client, in particular support for a proper push mechanism. [JMAP](http://jmap.io) is a modern replacement developed by FastMail, that is based on JSON via HTTP and strives to replace the plethora of proprietary APIs that vendors use to sidestep the shortcomings of IMAP. While not widely deployed, support is available on the server side in Cyrus and a work in progress in Dovecot, making this a promising protocol that we would love to support.
@@ -94,7 +94,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Mentor:** Vincent Breitmoser
 
-**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9:matrix.org) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ### Rich-Text Mail Composition
 **Brief explanation:** Editing of rich-text content and composition of HTML mails using a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) editor is a feature that is requested every once in a while. It is one of the main selling points of Kaiten, a proprietary fork of K-9. This fork has not been maintained in a while, but its code is available as a starting point to bring this feature back into K-9 itself. While rich-text editing is a nice feature to have, it is important to recognize that a large part of our user base prefers sticking to good old plain text email, meaning this feature must be implemented in a way that gets out of the way of those users.
@@ -109,7 +109,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Mentor:** Vincent Breitmoser
 
-**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9:matrix.org) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ### Proxy Support
 **Brief explanation:** Support for proxies at the application level is a nice feature to have for users with that extra bit of privacy requirement, since it allows obfuscating communication with their e-mail server. It also enables use of TOR using the [Orbot](https://guardianproject.info/apps/orbot/) App. This feature has a high reliability requirement - if the user configures a proxy, we must make sure never to establish a direct connection.
@@ -124,7 +124,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Mentor:** Dominik Schürmann
 
-**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9) or over XMPP (Jabber-ID: valodim@stratum0.org)
+**Contact:** [IRC/Riot](https://riot.im/app/#/room/#freenode_#k-9:matrix.org) or over XMPP (Jabber-ID: valodim@stratum0.org)
 
 ## Smaller Ideas
 
