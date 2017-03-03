@@ -3,7 +3,7 @@
 This is a page showing all proposed ideas for our application for the [Google Summer of Code 2017](https://summerofcode.withgoogle.com/).
 
 # About K-9 Mail
-[K-9 Mail](k9mail.github.io) is an open source email client with support for multiple accounts, search, IMAP push email, multi-folder sync, flagging, filing, signatures, BCC-self, OpenPGP & more! K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
+[K-9 Mail](https://k9mail.github.io/) is an open source email client with support for multiple accounts, search, IMAP push email, multi-folder sync, flagging, filing, signatures, BCC-self, OpenPGP & more! K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
 
 <img src="https://lh6.ggpht.com/JeLz0aBpONmCVz4KZeRbo443LfgokOQAJca0qmXbgvGn-EjwqVWTx1a1BJyKxGCw59Xw=h900-rw" alt="Screenshot" height="512" width="306" align="right" />
 
