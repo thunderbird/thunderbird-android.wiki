@@ -4,7 +4,7 @@ Want to contribute to K-9, but never used git before? Or just need a refresher? 
 the K-9 leaders want things done? Then this guide is for you!
 
 ##Notice
-This page first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact [me](https://github.com/ashleywillis), or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9). I created this guide as a reference for myself almost as much as for anyone else because I've only been using git for 12 days now.
+This page was first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact us, or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
 
 ##Create GitHub account
 First, set up a GitHub account if you don't already have one at https://github.com/signup/free.
@@ -35,6 +35,8 @@ See http://help.github.com/fork-a-repo/ for more information.
 ##Start Coding With Git
 
 Be sure to check out the [K-9 Code Style](https://github.com/k9mail/k-9/wiki/CodeStyle). It will save you from being told to make a whole bunch of changes that don't actually affect how the program works!
+
+In the future we hope to move to a more strict model where builds fail if the Code Style isn't obeyed but we're not quite there yet.
 
 ###Working with branches
 
