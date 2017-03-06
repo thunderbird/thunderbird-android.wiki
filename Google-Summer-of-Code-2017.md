@@ -31,6 +31,8 @@ The reason for this requirement is that you can show us that you have succeeded 
 
 To make it easier for you to get started, we picked some (hopefully) easy issues for this purpose: https://github.com/k9mail/k-9/labels/beginner
 
+(Ideally pick one not marked as 'being worked on' so that you don't conflict with another person getting started with K-9)
+
 Keep in mind that mentoring is about providing guidance to help you solve your task, but we don't want to keep holding your hand all the way. It's important for us to know that you can code and solve technical challenges on your own, while also maintaining a constructive dialogue of relevant design decisions with us.
 
 # Google Summer of Code Registration Procedure
