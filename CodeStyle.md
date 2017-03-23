@@ -3,7 +3,7 @@
 We're currently using the code style as specified in [settings.jar](https://github.com/k9mail/k-9/blob/master/tools/android-studio/settings.jar?raw=true).
 In Android Studio go to `File > Import settings…` and select the file. It will create a new code style profile called "K-9 Mail". None of your global settings will be overwritten!
 
-This webpage formalises the intended code style for the project. Increasingly these are being enforced by build-time linting tools like CheckStyle.
+What follows is the most common issues (the settings.jar has the full configuration) that get picked up in review.
 
 ## Java
 
