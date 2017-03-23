@@ -83,6 +83,7 @@ switch (property) {
     case ‘2’:
     default:
 	break;
+}
 ```
 
 ### Comments
