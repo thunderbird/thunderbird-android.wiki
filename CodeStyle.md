@@ -34,7 +34,7 @@ import static org.mockito.Mockito.*
 
 Class Names are expected to be upper camel-case starting (e.g. `BaseAccount`). 
 
-We prefer lowercasing initials (hence `ImapAccount` not `IMAPAccount`).
+We prefer treating acronyms as normal words in regard to capitalization (hence `ImapAccount` not `IMAPAccount`).
 
 In general, despite the use of packages, classes should be unique across the project where possible.
 
@@ -54,7 +54,7 @@ Variables should be lower camel-case. (e.g. `accountName`).
 
 They do not need to indicate the variable type (e.g. not `accountNameStr` or similar).
 
-They also should not be prefixed by `m` (e.g. not `mAccountName`). The codebase contains many examples of this but it is not good practice.
+They also should not be prefixed by `m` (e.g. not `mAccountName`). The codebase contains many examples of this for legacy reasons, but it is not good practice.
 
 ### Constants
 
@@ -78,11 +78,16 @@ Note the space between the `if` and the open-paren, the close-paren and the brac
 
 ```java
 switch (property) {
-    case ‘1’:
+    case "1": {
 	break;
-    case ‘2’:
-    default:
+    }
+    case "2":
+    // fallthrough should be used rarely, and noted by a comment:
+
+    // fallthrough
+    default: {
 	break;
+    }
 }
 ```
 
