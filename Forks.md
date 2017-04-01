@@ -13,6 +13,7 @@ K-9 itself is a fork of the original Android Open Source Project (AOSP) 'Mail' a
 * Mail'd for Notion Ink Adam
 * [K9 for Pure widget ](http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget) - A fork of K-9 for the proprietary "Pure Messaging Widget"
 * [Secure9 Mail](https://code.google.com/p/secure9mail/) - "Secure9 Mail is an email client built on K9 Mail v2.9. It adds 128 and 256 bit AES encryption, as well as key management and key agreement through the Diffie-Hellman protocol."
+* [K9-Material](https://github.com/scoute-dich/K9-MailClient) - A fork with material design
 * [K-10 Mail](http://1gravity.com) - A redesigned ICS (Holo) Design rewamp
 * [GMX Mail](https://market.android.com/details?id=de.gmx.mobile.android.mail)
 * [WEB.DE Mail](https://market.android.com/details?id=de.web.mobile.android.mail)
