@@ -1,8 +1,8 @@
-#Welcome to the K-9 Mail wiki!
+# Welcome to the K-9 Mail wiki!
 
 K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email.
 
-##Information for K-9 Mail users
+## Information for K-9 Mail users
 
 * [[ReleaseNotes]] describes changes in each version of K-9 Mail
 * [Manual](https://k9mail.github.io/documentation.html) now stores the user manual
@@ -14,7 +14,7 @@ Need help using or setting up K-9?
 Found a bug?
 * [[Learn how to report it|LoggingErrors]]
 
-##Contributing to K-9 Mail
+## Contributing to K-9 Mail
 
 [Pull requests](https://github.com/k9mail/k-9/pulls), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=%23k-9)) are always welcome.  If you feel like contributing financially, please make a donation to [F-Droid](https://f-droid.org/about/), the repository of Free and Open Source Software (FOSS) for the Android platform.
 
