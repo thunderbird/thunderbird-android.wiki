@@ -1,6 +1,6 @@
-#Release Notes
+# Release Notes
 
-##Minimum Android version compatibility:
+## Minimum Android version compatibility:
 * K-9 Mail Version 4.9xx and above: Android 4.0.3+ (Ice Cream Sandwich MR1, API 15)
 * 4.802-4.8xx: Android 2.2+ (Froyo, API 8)
 * 4.800-4.801: Android 4.4+ (KitKat, API 19)
