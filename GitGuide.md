@@ -1,20 +1,20 @@
-#Git Guide For K-9
+# Git Guide For K-9
 
 Want to contribute to K-9, but never used git before? Or just need a refresher? Or want to know how
 the K-9 leaders want things done? Then this guide is for you!
 
-##Notice
+## Notice
 This page was first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact us, or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
 
-##Create GitHub account
+## Create GitHub account
 First, set up a GitHub account if you don't already have one at https://github.com/signup/free.
 
-##Set Up Git
+## Set Up Git
 Here are instructions for setting up git for [Linux](http://help.github.com/linux-set-up-git/), [OSX](http://help.github.com/mac-set-up-git/), and [Windows](http://help.github.com/win-set-up-git/). 
 
 The Linux page covers installing with Synaptic (Debian/Ubuntu), but also includes important set up instructions for any distribution. Use whatever package manager your distribution uses (Gentoo example: `$ sudo emerge -av dev-vcs/git`).
 
-##Set Up Your Fork
+## Set Up Your Fork
 
 Fork K-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a few seconds you'll have your own repo, but it's all still just online.
 
@@ -32,7 +32,7 @@ Everything is now set up!
 
 See http://help.github.com/fork-a-repo/ for more information.
 
-##Start Coding With Git
+## Start Coding With Git
 
 Be sure to check out the [K-9 Code Style](https://github.com/k9mail/k-9/wiki/CodeStyle). It will save you from being told to make a whole bunch of changes that don't actually affect how the program works!
 
@@ -54,11 +54,11 @@ You can also combine the above with
 
 Now any changes you make will be isolated to this branch. Running `$ git branch` will show you what branches you have, and which one is active. Or if you're using Bash, see the end of this page to always know what branch is active.
 
-###Compiling and installing
+### Compiling and installing
 
 Check the [build instructions](https://github.com/k9mail/k-9/wiki/BuildingK9).
 
-###Committing changes
+### Committing changes
 
 Once you're happy, you need to add and commit your changes. Make sure not to add any files that were changed just for you (like build.properties, for example -- use local.properties instead) to be able to compile it on your system.
 
@@ -93,10 +93,10 @@ Once a commit is done (i.e. you should be really happy with it) you can push it 
 
 Now everyone has access to your new feature or bug fix! But if you actually want it included with K-9 and not just your fork, you need to send a pull request.
 
-###Send A Pull Request
+### Send A Pull Request
 Sending a pull request lets the main developers of K-9 know that you think you have something useful to add. On your forked project's main page you need to change the current branch to "NEWFEATURE", then click on "Pull Request". Give a descriptive title to the request, and any more necessary information in the body. Click on "Commits" and "Files Changed" to review what is being sent, and then back to "Preview Discussion". When you're satisfied, click on "Send pull request" and the people to the right will be notified of your contribution. Someone might comment on things that need to be changed, or clarified, or anything else. You'd then go back to your branch, make the changes, commit it (with a new note on what this commit changes) and push it to your fork. This new commit will automatically show up on the pull request.
 
-###Updating your master to K-9's master
+### Updating your master to K-9's master
 
 So, you've forked K-9 and cloned your fork, maybe have your own branches, but you haven't changed
 your master, and some time later K-9 is ahead of your master. Now you need your own master
@@ -121,7 +121,7 @@ Finally, update your repo's master:
 
 Now you can create new branches from the updated master. Yay!
 
-##Some Other Useful Commands
+## Some Other Useful Commands
 
 To merge branch `NEWFEATURE` with branch `OTHER`:
 
@@ -150,7 +150,7 @@ To save your work when you're not ready to make a commit:
 
 See http://ariejan.net/2008/04/23/git-using-the-stash/ on what to do with the stash.
 
-##Bash Prompt Listing Current Branch
+## Bash Prompt Listing Current Branch
 It'd be nice to always know what branch you're working on. If your shell is Bash, you can take it from
 
     ashley@tantrum k-9 $ 
