@@ -19,7 +19,7 @@ Found a bug?
 [Pull requests](https://github.com/k9mail/k-9/pulls), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=%23k-9)) are always welcome.  If you feel like contributing financially, please make a donation to [F-Droid](https://f-droid.org/about/), the repository of Free and Open Source Software (FOSS) for the Android platform.
 
 * [[BuildingK9]] describes how to build the project
-* [Manual](http://k9mail.github.io/) contains the beginnings of a user manual. If you know things, please [contribute to it](https://github.com/k9mail/k9mail.github.io/issues)
+* [Manual](https://k9mail.github.io/documentation.html) contains the beginnings of a user manual. If you know things, please [contribute to it](https://github.com/k9mail/k9mail.github.io/issues)
 * [[GitGuide]] describes how to set up and use Git and GitHub for K-9 (has some useful information even if you're familiar with GitHub)
 
 If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how to help us help you.
