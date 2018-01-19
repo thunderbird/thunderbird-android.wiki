@@ -1,4 +1,3 @@
-#Recording a debug log
 
 # Introduction
 
