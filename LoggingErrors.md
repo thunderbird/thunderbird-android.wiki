@@ -23,7 +23,7 @@ To fetch the debug log you have to attach the device to your PC and use the tool
         adb shell ps -A | grep k9
    The output will be similar to:
 
-       u0_a153       5191   587 4468612 112380 SyS_epoll_wait      0 S com.fsck.k9.debug
+       u0_a153       5191   587 4468612 112380 SyS_epoll_wait      0 S com.fsck.k9
    In this example the PID is 5191
 1. To capture the debug log in a file named k9-log.txt, enter the command:
 
