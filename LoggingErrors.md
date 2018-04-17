@@ -20,7 +20,15 @@ To fetch the debug log you have to attach the device to your PC and use the tool
 1. Follow [[these instructions|Installing-adb]] to install adb and to connect your device.
 1. Find the process ID of K-9 Mail:
 
+   In Linux / Mac
+
         adb shell ps -A | grep k9
+
+   In Windows
+ 
+        adb shell ps -A | findstr k9
+
+
    The output will be similar to:
 
        u0_a153       5191   587 4468612 112380 SyS_epoll_wait      0 S com.fsck.k9
