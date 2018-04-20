@@ -19,6 +19,5 @@ K-9 itself is a fork of the original Android Open Source Project (AOSP) 'Mail' a
 * [WEB.DE Mail](https://market.android.com/details?id=de.web.mobile.android.mail)
 * [mail.com Mail](https://market.android.com/details?id=com.mail.mobile.android.mail)
 * [1&1 Mail](https://play.google.com/store/apps/details?id=de.eue.mobile.android.mail)
-* [Multimedia Email Client](https://market.android.com/details?id=com.appletfounder.multimediaemail) - "Multimedia Email is an email client. [...] It supports multimedia. It can use phone camera to take an image/video as an attachment."; displays advertisements
 * [ChiaraMail for Android](https://play.google.com/store/apps/details?id=com.chiaramail.chiaramailforandroid) - ChiaraMail for Android is an implementation of Envelope-Content Splitting for the Android platform and is one of several ECS-enabling extensions offered by [ChiaraMail Corp.](http://www.chiaramail.com)
 * [SMS Backup+](https://github.com/jberkel/sms-backup-plus) uses K-9 internally to backup text messages and call logs to any IMAP server
