@@ -1,3 +1,5 @@
+pdf version for this doc: https://github.com/llrraa/k-9/blob/docs%2Bhow/docs/How%20K9mail%20works.pdf
+
 How K9mail works
 
 index
