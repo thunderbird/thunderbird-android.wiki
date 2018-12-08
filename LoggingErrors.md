@@ -22,7 +22,7 @@ To fetch the debug log you have to attach the device to your PC and use the tool
 
    In Linux / Mac
 
-        adb shell ps pgrep k9
+        adb shell pgrep k9
 
    In Windows
  
