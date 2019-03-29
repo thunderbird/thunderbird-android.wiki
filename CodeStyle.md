@@ -13,7 +13,7 @@ What follows is the most common issues (the settings.jar has the full configurat
 
 Sub-package names should be single ASCII English words or rarely two words, all lowercase, with no hyphen or other separator.
 
-## Imports
+### Imports
 
 The order and style of imports should be:
 
