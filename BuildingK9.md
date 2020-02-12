@@ -2,7 +2,7 @@
 
 ## Introduction
 
-K-9 Mail targets Java 8. The current development version of K-9 Mail runs on Android 4.4 (API level 19) and newer versions. 
+K-9 Mail targets Java 8. The current development version of K-9 Mail runs on Android 5.0 (API level 21) and newer versions. 
 
 ## Requirements
 
