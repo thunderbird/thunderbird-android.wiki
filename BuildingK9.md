@@ -7,8 +7,8 @@ K-9 Mail targets Java 8. The current development version of K-9 Mail runs on And
 ## Requirements
 
 Install the following via the [Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html):
-* Android SDK Build-tools 28.0.3
-* SDK Platform 28
+* Android SDK Build-tools 29.0.2
+* SDK Platform 29
 
 ## Building with Android Studio
 If you want to modify K-9 Mail we highly recommend using [Android Studio](http://developer.android.com/sdk/index.html).
