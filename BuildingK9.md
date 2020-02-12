@@ -17,6 +17,8 @@ Use the "Import project" functionality of Android Studio to start the import wiz
 
 
 ## Building with Gradle on the command line
+To be able to build K-9 Mail on the command line, you need the Java Development Kit (JDK) version 8 installed. On most Linux distributions `openjdk-8-jdk` can be installed via the package manager. For all other platforms try [AdoptOpenJDK](https://adoptopenjdk.net/).
+
 To create a debug build on Unix-based systems use the command:
 
     ./gradlew assembleDebug
