@@ -5,7 +5,7 @@ K-9 Mail is an open source email client focused on making it easy to chew throug
 ## Information for K-9 Mail users
 
 * Release Notes for modern versions are [listed on GitHub](https://github.com/k9mail/k-9/releases). The [[ReleaseNotes]] page covers older versions
-* [The website](https://k9mail.github.io/documentation.html) now stores the user manual and other documentation
+* [The website](https://k9mail.app/documentation/) now stores the user manual and other documentation
 
 Need help using or setting up K-9?
 * [Support Forum/Mailing List](http://groups.google.com/group/k-9-mail)
