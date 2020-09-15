@@ -38,7 +38,7 @@ To fetch the debug log you have to attach the device to your PC and use the tool
        adb logcat -d --pid=<PID> > k9-log.txt
 
 ## Step 4: Create an Issue in our Bug Tracker
-To be able to fix your problem we need to know about it. Please create a [new issue](https://github.com/k9mail/k-9/issues/new) in our [bug tracker](https://github.com/k9mail/k-9/issues). Attach a copy of the debug log you just created.
+To be able to fix your problem we need to know about it. Please create a [new issue](https://github.com/k9mail/k-9/issues/new/choose) in our [bug tracker](https://github.com/k9mail/k-9/issues). Attach a copy of the debug log you just created.
 
 It's ok to remove your password from the debug log. Other than that, please give us as much of the log as you possibly can. 
 
