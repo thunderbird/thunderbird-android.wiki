@@ -20,7 +20,7 @@ Fork K-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towar
 
 To clone your repo locally, enter
 
-    $ git clone git@github.com:USERNAME/k-9.git
+    $ git clone https://github.com/USERNAME/k-9.git
 
 This will create a directory called "k-9" in your current directory. `USERNAME` is your github username (most occurances of code in CAPS in this guide is meant as a variable, with the exceptions of HEAD which is git-specific and the bash code at the end of this document). In order for your code to keep up with K-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
 
