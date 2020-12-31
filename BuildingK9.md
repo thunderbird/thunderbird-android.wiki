@@ -28,7 +28,7 @@ On Windows open the command prompt and enter the command:
     gradlew.bat assembleDebug
 
 ## Check/fix code style
-We use [ktlint](https://ktlint.github.io/) to enfore code style rules for Kotlin code. To check for code style violations use the command:
+We use [ktlint](https://ktlint.github.io/) to enforce code style rules for Kotlin code. To check for code style violations use the command:
 
     ./gradlew ktlintCheck
 
