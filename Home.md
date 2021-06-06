@@ -24,4 +24,6 @@ Found a bug?
 
 If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how to help us help you.
 
-Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=%23k-9).
+Developers, join us on…
+- Matrix: [#k9mail:matrix.org](https://matrix.to/#/#k9mail:matrix.org)
+- IRC: [#k9mail on Libera Chat](https://web.libera.chat/#k9mail)
