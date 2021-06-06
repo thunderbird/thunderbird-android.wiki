@@ -26,12 +26,24 @@ This page tries to list the current 'infrastructure' available to the project al
   * cketti
   * ByteHamster
 
-## Matrix
+## Social media
+
+### Twitter
+* Link: https://twitter.com/k9mail_app
+* Owner: cketti
+
+### Mastodon
+* Link: https://fosstodon.org/@k9mail
+* Owner: cketti
+
+## Chat
+
+### Matrix
 * Link: https://matrix.to/#/#k9mail:matrix.org
 * Room: #k9mail:matrix.org
 * Admin: cketti
 
-## IRC
+### IRC
 
 * Link: ircs://irc.libera.chat:6697/k9mail
 * Network: Libera Chat (https://libera.chat/)
@@ -41,12 +53,12 @@ This page tries to list the current 'infrastructure' available to the project al
 * Operators:
   * cketti
 
-## Transifex
+## Transifex (translation service)
 * Link: https://www.transifex.com/projects/p/k9mail/
 * Maintainers:
   * cketti
 
-## Google Groups
+## Google Groups (mailing lists)
 
 ### K-9 Mail Developers List
 * Link: https://groups.google.com/forum/#!forum/k-9-dev
