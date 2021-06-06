@@ -4,7 +4,7 @@ Want to contribute to K-9, but never used git before? Or just need a refresher? 
 the K-9 leaders want things done? Then this guide is for you!
 
 ## Notice
-This page was first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact us, or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
+This page was first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact us, or change it if needed.
 
 ## Create GitHub account
 First, set up a GitHub account if you don't already have one at https://github.com/signup/free.
