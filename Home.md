@@ -8,8 +8,9 @@ K-9 Mail is an open source email client focused on making it easy to chew throug
 * [The website](https://k9mail.app/documentation/) now stores the user manual and other documentation
 
 Need help using or setting up K-9?
-* [Support Forum/Mailing List](http://groups.google.com/group/k-9-mail)
-* [Chat](http://webchat.freenode.net/?channels=%23k-9)
+* [Support Forum](https://forum.k9mail.app/)
+* [Chat (Matrix)](https://matrix.to/#/#k9mail:matrix.org)
+* [Chat (IRC)](https://web.libera.chat/#k9mail)
 
 Found a bug?
 * [[Learn how to report it|LoggingErrors]]
