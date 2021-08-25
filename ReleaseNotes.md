@@ -14,12 +14,15 @@
 * 3.906 and below: Android 1+ (Base, API 3)
 
 ## Change Logs:
-Change Logs are available for each of the code branches under active development.  These logs are automatically updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
+Change Logs are available for each of the code branches under active development.  These logs are updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 
+<!--
+* [5.9xx Main (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_master_branch.xml)
+-->
 
-* [5.7xx Master (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_master_branch.xml)  (This includes change log history for earlier unstable versions as well: 5.3xx, 5.1xx, 4.9xx, 4.7xx, 4.5xx, 4.3xx.)
+* [5.8xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_5.8-MAINT_branch.xml)
 
-* [5.6xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_5.6-MAINT_branch.xml)
+* [5.6xx Branch.](https://k9mail.github.io/k-9/changelog_5.6-MAINT_branch.xml)
 
 * [5.4xx Branch.](https://k9mail.github.io/k-9/changelog_5.4-MAINT_branch.xml)
 
