@@ -40,7 +40,7 @@ In the future we hope to move to a more strict model where builds fail if the Co
 
 ###Working with branches
 
-Git starts out in the master branch, but this should be left alone in order to be updated with K-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
+Git starts out in the main branch, but this should be left alone in order to be updated with K-9's main branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
 
     $ git branch NEWFEATURE  
 
@@ -96,30 +96,30 @@ Now everyone has access to your new feature or bug fix! But if you actually want
 ### Send A Pull Request
 Sending a pull request lets the main developers of K-9 know that you think you have something useful to add. On your forked project's main page you need to change the current branch to "NEWFEATURE", then click on "Pull Request". Give a descriptive title to the request, and any more necessary information in the body. Click on "Commits" and "Files Changed" to review what is being sent, and then back to "Preview Discussion". When you're satisfied, click on "Send pull request" and the people to the right will be notified of your contribution. Someone might comment on things that need to be changed, or clarified, or anything else. You'd then go back to your branch, make the changes, commit it (with a new note on what this commit changes) and push it to your fork. This new commit will automatically show up on the pull request.
 
-### Updating your master to K-9's master
+### Updating your main to K-9's main
 
 So, you've forked K-9 and cloned your fork, maybe have your own branches, but you haven't changed
-your master, and some time later K-9 is ahead of your master. Now you need your own master
+your main, and some time later K-9 is ahead of your main. Now you need your own main
 to be up to date so you can make changes where code has been changed by others (or even a pull   
 request of yours that was merged!).
 
-First, make sure you're in master:
+First, make sure you're in main:
 
-    $ git checkout master
+    $ git checkout main
 
 Next, fetch it: 
 
     $ git fetch upstream
 
-Now, merge the changes from upstream/master to your local master: 
+Now, merge the changes from upstream/main to your local main: 
 
-    $ git merge upstream/master
+    $ git merge upstream/main
 
-Finally, update your repo's master: 
+Finally, update your repo's main: 
 
-    $ git push origin master
+    $ git push origin main
 
-Now you can create new branches from the updated master. Yay!
+Now you can create new branches from the updated main. Yay!
 
 ## Some Other Useful Commands
 
@@ -157,9 +157,9 @@ It'd be nice to always know what branch you're working on. If your shell is Bash
 
 to
 
-    ashley@tantrum k-9 (master) $ 
+    ashley@tantrum k-9 (main) $ 
 
-(where `ashley@tantrum` is green, `k-9` and `$` are blue, and `(master)` is yellow) by entering the following in your `~/.bashrc` file
+(where `ashley@tantrum` is green, `k-9` and `$` are blue, and `(main)` is yellow) by entering the following in your `~/.bashrc` file
 
     function parse_git_branch {
       ref=$(git symbolic-ref HEAD 2> /dev/null) || return
