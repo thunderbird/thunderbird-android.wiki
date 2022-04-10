@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Welcome to the K-9 Mail wiki!
 
 K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email.
