@@ -16,9 +16,11 @@
 ## Change Logs:
 Change Logs are available for each of the code branches under active development.  These logs are updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 
-* [5.9xx Main (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_master_branch.xml)
+* [6.1xx Main (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_main_branch.xml)
 
-* [5.8xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_5.8-MAINT_branch.xml)
+* [6.0xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_6.0-MAINT_branch.xml)
+
+* [5.8xx Branch.](https://k9mail.github.io/k-9/changelog_5.8-MAINT_branch.xml)
 
 * [5.6xx Branch.](https://k9mail.github.io/k-9/changelog_5.6-MAINT_branch.xml)
 
