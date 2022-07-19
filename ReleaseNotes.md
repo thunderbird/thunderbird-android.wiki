@@ -16,29 +16,29 @@
 ## Change Logs:
 Change Logs are available for each of the code branches under active development.  These logs are updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 
-* [6.3xx Main (unstable) Development Branch.](https://k9mail.github.io/k-9/changelog_main_branch.xml)
+* [6.3xx Main (unstable) Development Branch.](https://thundernest.github.io/k-9/changelog_main_branch.xml)
 
-* [6.2xx (current stable) Branch.](https://k9mail.github.io/k-9/changelog_6.2-MAINT_branch.xml)
+* [6.2xx (current stable) Branch.](https://thundernest.github.io/k-9/changelog_6.2-MAINT_branch.xml)
 
-* [6.0xx Branch.](https://k9mail.github.io/k-9/changelog_6.0-MAINT_branch.xml)
+* [6.0xx Branch.](https://thundernest.github.io/k-9/changelog_6.0-MAINT_branch.xml)
 
-* [5.8xx Branch.](https://k9mail.github.io/k-9/changelog_5.8-MAINT_branch.xml)
+* [5.8xx Branch.](https://thundernest.github.io/k-9/changelog_5.8-MAINT_branch.xml)
 
-* [5.6xx Branch.](https://k9mail.github.io/k-9/changelog_5.6-MAINT_branch.xml)
+* [5.6xx Branch.](https://thundernest.github.io/k-9/changelog_5.6-MAINT_branch.xml)
 
-* [5.4xx Branch.](https://k9mail.github.io/k-9/changelog_5.4-MAINT_branch.xml)
+* [5.4xx Branch.](https://thundernest.github.io/k-9/changelog_5.4-MAINT_branch.xml)
 
-* [5.2xx Branch.](https://k9mail.github.io/k-9/changelog_5.2-MAINT_branch.xml)
+* [5.2xx Branch.](https://thundernest.github.io/k-9/changelog_5.2-MAINT_branch.xml)
 
-* [5.0xx Branch.](https://k9mail.github.io/k-9/changelog_5.0-MAINT_branch.xml)
+* [5.0xx Branch.](https://thundernest.github.io/k-9/changelog_5.0-MAINT_branch.xml)
 
 # Older Releases
 
 Release notes for earlier versions of K-9 Mail can be found below.
 
-* [4.8xx Branch.](https://k9mail.github.io/k-9/changelog_4.8-MAINT_branch.xml)  [_Note:_ The first two releases on this branch (4.800 & 4.801) will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Later releases (4.802+) are compatible with Android 2.2+ (Froyo).]
+* [4.8xx Branch.](https://thundernest.github.io/k-9/changelog_4.8-MAINT_branch.xml)  [_Note:_ The first two releases on this branch (4.800 & 4.801) will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Later releases (4.802+) are compatible with Android 2.2+ (Froyo).]
 
-* [4.590 Branch](https://k9mail.github.io/k-9/changelog_4.6-MAINT_branch.xml) (This was intended to become the 4.6xx branch, but issues related to the release of Android 4.4 interrupted K-9 Mail's normal release process.)
+* [4.590 Branch](https://thundernest.github.io/k-9/changelog_4.6-MAINT_branch.xml) (This was intended to become the 4.6xx branch, but issues related to the release of Android 4.4 interrupted K-9 Mail's normal release process.)
 
 # K-9 Mail 4.409
 
