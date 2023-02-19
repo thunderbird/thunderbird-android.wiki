@@ -16,9 +16,11 @@
 ## Change Logs:
 Change Logs are available for each of the code branches under active development.  These logs are updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 
-* [6.3xx Main (unstable) Development Branch.](https://thundernest.github.io/k-9/changelog_main_branch.xml)
+* [6.5xx Main (unstable) Development Branch.](https://thundernest.github.io/k-9/changelog_main_branch.xml)
 
-* [6.2xx (current stable) Branch.](https://thundernest.github.io/k-9/changelog_6.2-MAINT_branch.xml)
+* [6.4xx (current stable) Branch.](https://thundernest.github.io/k-9/changelog_6.4-MAINT_branch.xml)
+
+* [6.2xx Branch.](https://thundernest.github.io/k-9/changelog_6.2-MAINT_branch.xml)
 
 * [6.0xx Branch.](https://thundernest.github.io/k-9/changelog_6.0-MAINT_branch.xml)
 
