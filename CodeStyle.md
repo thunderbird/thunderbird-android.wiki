@@ -6,7 +6,7 @@ Try to follow the existing code style.
 
 The project is mostly following Kotlin's [coding conventions](https://kotlinlang.org/docs/coding-conventions.html).
 
-We're using [ktlint](https://pinterest.github.io/ktlint/) to enforce formatting rules. You can use the Gradle task `ktlintCheck` to check the code and the task `ktlintFormat` to automatically fix violations.
+We're using [spotless](https://github.com/diffplug/spotless) with [ktlint](https://pinterest.github.io/ktlint/) to enforce formatting rules. You can use the Gradle task `spotlessCheck` to check the code and the task `spotlessApply` to automatically fix violations.
 
 ## Java
 
