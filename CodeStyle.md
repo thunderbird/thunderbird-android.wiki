@@ -8,6 +8,13 @@ The project is mostly following Kotlin's [coding conventions](https://kotlinlang
 
 We're using [spotless](https://github.com/diffplug/spotless) with [ktlint](https://pinterest.github.io/ktlint/) to enforce formatting rules. You can use the Gradle task `spotlessCheck` to check the code and the task `spotlessApply` to automatically fix violations.
 
+### Enum or Sealed Class/Interface
+
+When you need to decide which one to pick, follow this rules:
+
+* Use enum when you have a simple set of immutable constants.
+* Use sealed interface/class when you need more flexibility, or when you need to attach state or behavior to the constants.
+
 ## Java
 
 Try to avoid writing new Java code as much as possible.
