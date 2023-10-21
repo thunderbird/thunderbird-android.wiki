@@ -1,1 +1,0 @@
-Head over to the [K-9 Mail project page on Transifex](https://www.transifex.com/projects/p/k9mail/) to help with translating K-9 Mail.
