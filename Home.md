@@ -4,7 +4,7 @@ K-9 Mail is an open source email client for Android.
 
 ## Information for K-9 Mail users
 
-* Release Notes for modern versions are [listed on GitHub](https://github.com/thundernest/k-9/releases). The [[ReleaseNotes]] page covers older versions.
+* Release Notes for modern versions are [listed on GitHub](https://github.com/thunderbird/thunderbird-android/releases). The [[ReleaseNotes]] page covers older versions.
 * The [user manual](https://docs.k9mail.app/) contains instructions on how to use the app.
 
 Need help using or setting up K-9?
@@ -17,7 +17,7 @@ Found a bug?
 
 ## Contributing to K-9 Mail
 
-[Pull requests](https://github.com/thundernest/k-9/pulls) and [bug reports](https://github.com/thundernest/k-9/issues/) are always welcome. You can help translate the app to your language by heading over to [Weblate](https://hosted.weblate.org/projects/tb-android/).
+[Pull requests](https://github.com/thunderbird/thunderbird-android/pulls) and [bug reports](https://github.com/thunderbird/thunderbird-android/issues/) are always welcome. You can help translate the app to your language by heading over to [Weblate](https://hosted.weblate.org/projects/tb-android/).
 
 * [[BuildingK9]] describes how to build the app.
 * There's a [user manual](https://docs.k9mail.app/). If you know things, please [contribute to it](https://github.com/k9mail/k9mail-docs/issues).
