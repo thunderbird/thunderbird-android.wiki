@@ -60,7 +60,7 @@ This page tries to list the current 'infrastructure' available to the project al
 
 ## Google Groups (mailing lists)
 
-### K-9 Mail Developers List
+### K-9 Mail Developers List (retired)
 * Link: https://groups.google.com/forum/#!forum/k-9-dev
 * Email: k-9-dev@googlegroups.com
 * Owners:
