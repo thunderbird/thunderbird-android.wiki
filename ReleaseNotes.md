@@ -16,9 +16,12 @@
 ## Change Logs:
 Change Logs are available for each of the code branches under active development.  These logs are updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
 
-* [6.7xx Main (unstable) Development Branch.](https://thunderbird.github.io/thunderbird-android/changelog_main_branch.xml)
 
-* [6.6xx (current stable) Branch.](https://thunderbird.github.io/thunderbird-android/changelog_6.6-MAINT_branch.xml)
+* [6.9xx Main (unstable) Development Branch.](https://thunderbird.github.io/thunderbird-android/changelog_main_branch.xml)
+
+* [6.8xx (current stable) Branch.](https://thunderbird.github.io/thunderbird-android/changelog_6.8-MAINT_branch.xml)
+
+* [6.6xx Branch.](https://thunderbird.github.io/thunderbird-android/changelog_6.6-MAINT_branch.xml)
 
 * [6.4xx Branch.](https://thunderbird.github.io/thunderbird-android/changelog_6.4-MAINT_branch.xml)
 
