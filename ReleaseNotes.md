@@ -1,6 +1,7 @@
 # Release Notes
 
 ## Minimum Android version compatibility:
+* Thunderbird for Android 8.0 and above: Android 5.0 (Lollipop, API 21)
 * K-9 Mail Version 5.7xx and above: Android 5.0 (Lollipop, API 21)
 * 4.9xx-5.600: Android 4.0.3+ (Ice Cream Sandwich MR1, API 15)
 * 4.802-4.8xx: Android 2.2+ (Froyo, API 8)
