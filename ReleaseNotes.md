@@ -1,5 +1,8 @@
 # Release Notes
 
+> [!WARNING] 
+> This page only shows release notes from K-9 Mail 6.9 and below. To view the latest release notes, please check the [releases page](https://github.com/thunderbird/thunderbird-android/releases/).
+
 ## Minimum Android version compatibility:
 * Thunderbird for Android 8.0 and above: Android 5.0 (Lollipop, API 21)
 * K-9 Mail Version 5.7xx and above: Android 5.0 (Lollipop, API 21)
