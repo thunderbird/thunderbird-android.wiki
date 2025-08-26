@@ -19,7 +19,6 @@ Found a bug?
 
 [Pull requests](https://github.com/thunderbird/thunderbird-android/pulls) and [bug reports](https://github.com/thunderbird/thunderbird-android/issues/) are always welcome. You can help translate the app to your language by heading over to [Weblate](https://hosted.weblate.org/projects/tb-android/).
 
-* [[BuildingK9]] describes how to build the app.
 * There's a [user manual](https://docs.k9mail.app/). If you know things, please [contribute to it](https://github.com/k9mail/k9mail-docs/issues).
 * [[GitGuide]] describes how to set up and use Git and GitHub for K-9 (has some useful information even if you're familiar with GitHub).
 
