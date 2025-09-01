@@ -1,4 +1,10 @@
-# Welcome to the K-9 Mail wiki!
+# This wiki is outdated
+
+Please have a look at the latest available documentation at: https://thunderbird.github.io/thunderbird-android/docs/latest/
+
+We will move relevant content from the wiki to this new doc and close the wiki once finished.
+
+# Old: Welcome to the K-9 Mail wiki!
 
 K-9 Mail is an open source email client for Android.
 
